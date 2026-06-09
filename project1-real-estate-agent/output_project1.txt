@@ -1,0 +1,227 @@
+
+============================================================
+🏠 AI Real Estate Property Recommendation Agent
+============================================================
+
+Type 'quit' to exit
+
+✅ Loaded 30 properties in database
+
+
+🔍 What are you looking for? > 
+📝 Analyzing your request...
+
+🔧 Extracted Criteria:
+----------------------------------------
+   city: Riyadh
+   property_type: apartment
+   purpose: rent
+   max_price: 7000
+   bedrooms: 2
+   parking: True
+   furnishing: furnished
+
+🏆 Top 4 Recommendations:
+============================================================
+
+1. Affordable 2-Bedroom (Match Score: 95%)
+
+🏠 Affordable 2-Bedroom
+   📍 Riyadh - Al Manakh
+   💰 3,800 SAR (rent)
+   🛏️ 2 beds | 🛁 1 bath | 📐 85m²
+   🚗 Parking: ✅ | 🛋️ Furnishing: unfurnished
+   📝 Good value for money
+
+   📋 Why this property?
+      ✅ Within budget (3,800 ≤ 7,000)
+      ✅ Exactly 2 bedrooms
+      ✅ Parking available
+
+2. Executive Apartment (Match Score: 60%)
+
+🏠 Executive Apartment
+   📍 Riyadh - Al Muruj
+   💰 7,500 SAR (rent)
+   🛏️ 2 beds | 🛁 2 bath | 📐 120m²
+   🚗 Parking: ✅ | 🛋️ Furnishing: furnished
+   📝 Executive finish, business area
+
+   📋 Why this property?
+      ⚠️ Over budget by 500 SAR
+      ✅ Exactly 2 bedrooms
+      ✅ furnished as requested
+
+3. Luxury Apartment in Olaya (Match Score: 45%)
+
+🏠 Luxury Apartment in Olaya
+   📍 Riyadh - Olaya
+   💰 8,500 SAR (rent)
+   🛏️ 3 beds | 🛁 3 bath | 📐 140m²
+   🚗 Parking: ✅ | 🛋️ Furnishing: furnished
+   📝 Modern apartment with smart home features
+
+   📋 Why this property?
+      ⚠️ Over budget by 1,500 SAR
+      ✅ 3 bedrooms (more than 2)
+      ✅ furnished as requested
+
+4. Penthouse in Kingdom Tower (Match Score: 45%)
+
+🏠 Penthouse in Kingdom Tower
+   📍 Riyadh - Al Olaya
+   💰 25,000 SAR (rent)
+   🛏️ 4 beds | 🛁 4 bath | 📐 280m²
+   🚗 Parking: ✅ | 🛋️ Furnishing: furnished
+   📝 Luxury penthouse with panoramic views
+
+   📋 Why this property?
+      ⚠️ Over budget by 18,000 SAR
+      ✅ 4 bedrooms (more than 2)
+      ✅ furnished as requested
+
+============================================================
+
+🔍 What are you looking for? > 
+📝 Analyzing your request...
+
+   (Auto-detected: studio = 0 bedrooms)
+🔧 Extracted Criteria:
+----------------------------------------
+   city: Jeddah
+   property_type: studio
+   purpose: rent
+   max_price: 3000
+
+🏆 Top 1 Recommendations:
+============================================================
+
+1. Cheapest Studio (Match Score: 80%)
+
+🏠 Cheapest Studio
+   📍 Jeddah - Al Baghdadiyah
+   💰 1,800 SAR (rent)
+   🛏️ Studio | 🛁 1 bath | 📐 30m²
+   🚗 Parking: ❌ | 🛋️ Furnishing: unfurnished
+   📝 Very basic, lowest price
+
+   📋 Why this property?
+      ✅ Within budget (1,800 ≤ 3,000)
+      ✅ Exactly 0 bedrooms
+
+============================================================
+
+🔍 What are you looking for? > 
+📝 Analyzing your request...
+
+🔧 Extracted Criteria:
+----------------------------------------
+   city: Riyadh
+   property_type: villa
+   purpose: rent
+   max_price: 15000
+   bedrooms: 5
+
+🏆 Top 3 Recommendations:
+============================================================
+
+1. Family Villa in Al Nakheel (Match Score: 80%)
+
+🏠 Family Villa in Al Nakheel
+   📍 Riyadh - Al Nakheel
+   💰 12,000 SAR (rent)
+   🛏️ 5 beds | 🛁 4 bath | 📐 350m²
+   🚗 Parking: ✅ | 🛋️ Furnishing: semi-furnished
+   📝 Large villa with private garden
+
+   📋 Why this property?
+      ✅ Within budget (12,000 ≤ 15,000)
+      ✅ Exactly 5 bedrooms
+
+2. Luxury Villa (Match Score: 25%)
+
+🏠 Luxury Villa
+   📍 Riyadh - Al Khuzama
+   💰 18,000 SAR (rent)
+   🛏️ 5 beds | 🛁 5 bath | 📐 400m²
+   🚗 Parking: ✅ | 🛋️ Furnishing: furnished
+   📝 Premium finishing, maid's room
+
+   📋 Why this property?
+      ⚠️ Over budget by 3,000 SAR
+      ✅ Exactly 5 bedrooms
+
+3. Diplomatic Quarter Villa (Match Score: 25%)
+
+🏠 Diplomatic Quarter Villa
+   📍 Riyadh - Diplomatic Quarter
+   💰 22,000 SAR (rent)
+   🛏️ 5 beds | 🛁 5 bath | 📐 500m²
+   🚗 Parking: ✅ | 🛋️ Furnishing: furnished
+   📝 Secure compound, embassy area
+
+   📋 Why this property?
+      ⚠️ Over budget by 7,000 SAR
+      ✅ Exactly 5 bedrooms
+
+============================================================
+
+🔍 What are you looking for? > 
+📝 Analyzing your request...
+
+🔧 Extracted Criteria:
+----------------------------------------
+   city: Dammam
+   property_type: apartment
+   purpose: sale
+   bedrooms: 2
+
+🏆 Top 1 Recommendations:
+============================================================
+
+1. Downtown Apartment (Match Score: 45%)
+
+🏠 Downtown Apartment
+   📍 Dammam - Al Faisaliyah
+   💰 480,000 SAR (sale)
+   🛏️ 2 beds | 🛁 2 bath | 📐 105m²
+   🚗 Parking: ✅ | 🛋️ Furnishing: unfurnished
+   📝 Central location
+
+   📋 Why this property?
+      ✅ Exactly 2 bedrooms
+
+============================================================
+
+🔍 What are you looking for? > 
+📝 Analyzing your request...
+
+🔧 Extracted Criteria:
+----------------------------------------
+   city: Jeddah
+   property_type: townhouse
+   purpose: rent
+   max_price: 8000
+   bedrooms: 4
+   parking: True
+
+🏆 Top 1 Recommendations:
+============================================================
+
+1. Townhouse in Al Safa (Match Score: 40%)
+
+🏠 Townhouse in Al Safa
+   📍 Jeddah - Al Safa
+   💰 9,000 SAR (rent)
+   🛏️ 4 beds | 🛁 3 bath | 📐 220m²
+   🚗 Parking: ✅ | 🛋️ Furnishing: semi-furnished
+   📝 Family community with park
+
+   📋 Why this property?
+      ⚠️ Over budget by 1,000 SAR
+      ✅ Exactly 4 bedrooms
+      ✅ Parking available
+
+============================================================
+
+🔍 What are you looking for? > 

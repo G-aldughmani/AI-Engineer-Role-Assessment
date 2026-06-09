@@ -1,0 +1,27 @@
+Test Inputs for AI Real Estate Agent
+====================================
+
+Test 1: 
+"I need a furnished 2-bedroom apartment in Riyadh with parking, budget under 7,000 SAR/month"
+
+Test 2:
+"Looking for a studio in Jeddah under 3,000 SAR"
+
+Test 3:
+"Family villa with 5 bedrooms in Riyadh, budget up to 15,000"
+
+Test 4:
+"Apartment for sale in Dammam with 2 bedrooms"
+
+Test 5:
+"Townhouse with parking, under 8,000 SAR for rent in Jeddah"
+
+Expected Behavior:
+- Tests 1-4 should return matching properties
+- Test 5 should return no match (or ask follow-up)
+
+Edge Cases to Test:
+- Missing budget
+- No city specified
+- Unfurnished requirement
+- Sale vs rent

@@ -1,0 +1,132 @@
+{
+  "services": [
+    {
+      "id": 1,
+      "name": "Website Design - 5 Pages",
+      "category": "web-design",
+      "base_price": 2500,
+      "unit": "project",
+      "description": "Responsive design, contact form, basic SEO setup"
+    },
+    {
+      "id": 2,
+      "name": "Additional Website Page",
+      "category": "web-design",
+      "base_price": 300,
+      "unit": "page",
+      "description": "Extra page beyond the initial package"
+    },
+    {
+      "id": 3,
+      "name": "E-commerce Setup",
+      "category": "e-commerce",
+      "base_price": 5000,
+      "unit": "project",
+      "description": "Product catalog, shopping cart, payment gateway integration"
+    },
+    {
+      "id": 4,
+      "name": "Payment Gateway Integration",
+      "category": "e-commerce",
+      "base_price": 1500,
+      "unit": "gateway",
+      "description": "PayPal, Stripe, or local payment integration"
+    },
+    {
+      "id": 5,
+      "name": "Basic SEO (Monthly)",
+      "category": "seo",
+      "base_price": 1200,
+      "unit": "month",
+      "description": "Keyword research, on-page optimization, monthly report"
+    },
+    {
+      "id": 6,
+      "name": "Hosting (Shared, Yearly)",
+      "category": "hosting",
+      "base_price": 480,
+      "unit": "year",
+      "description": "20GB storage, free domain, SSL certificate"
+    },
+    {
+      "id": 7,
+      "name": "Domain Registration (.com)",
+      "category": "hosting",
+      "base_price": 50,
+      "unit": "year",
+      "description": "Standard .com domain registration"
+    },
+    {
+      "id": 8,
+      "name": "Logo Design",
+      "category": "design",
+      "base_price": 800,
+      "unit": "project",
+      "description": "Unique logo with 3 initial concepts, vector files"
+    },
+    {
+      "id": 9,
+      "name": "Monthly Maintenance",
+      "category": "maintenance",
+      "base_price": 900,
+      "unit": "month",
+      "description": "Backups, security updates, minor changes (up to 2 hours)"
+    },
+    {
+      "id": 10,
+      "name": "AI Chatbot Integration",
+      "category": "ai",
+      "base_price": 3000,
+      "unit": "project",
+      "description": "Custom AI chatbot for website (basic training included)"
+    },
+    {
+      "id": 11,
+      "name": "Content Writing (per 500 words)",
+      "category": "content",
+      "base_price": 150,
+      "unit": "500-words",
+      "description": "SEO-optimized content, one revision included"
+    },
+    {
+      "id": 12,
+      "name": "UI/UX Design (per screen)",
+      "category": "design",
+      "base_price": 600,
+      "unit": "screen",
+      "description": "High-fidelity wireframes and prototypes"
+    },
+    {
+      "id": 13,
+      "name": "Social Media Management (Monthly)",
+      "category": "marketing",
+      "base_price": 1800,
+      "unit": "month",
+      "description": "3 platforms, 15 posts/month, engagement tracking"
+    },
+    {
+      "id": 14,
+      "name": "Consulting Hour",
+      "category": "consulting",
+      "base_price": 350,
+      "unit": "hour",
+      "description": "Technical or business consultation (online or on-site)"
+    },
+    {
+      "id": 15,
+      "name": "Website Migration",
+      "category": "web-development",
+      "base_price": 1200,
+      "unit": "project",
+      "description": "Migrate existing website to new hosting or CMS"
+    },
+        {
+      "id": 16,
+      "name": "Contact Form Integration",
+      "category": "web-development",
+      "base_price": 200,
+      "unit": "project",
+      "description": "Custom contact form with validation and email notifications"
+    }
+  ]
+}
